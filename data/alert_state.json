@@ -2,27 +2,27 @@
   "rules": {
     "beartrap-too-high": {
       "active": false,
-      "last_cfs": 1200.0,
+      "last_cfs": 1210.0,
       "since": "2026-11-11T14:26:12+00:00"
     },
     "gallatin-canyon-big": {
       "active": false,
-      "last_cfs": 292.0,
+      "last_cfs": 311.0,
       "since": "2026-11-11T14:26:12+00:00"
     },
     "gallatin-canyon-in": {
       "active": false,
-      "last_cfs": 292.0,
+      "last_cfs": 311.0,
       "since": "2026-11-11T14:26:12+00:00"
     },
     "stillwater-dropping-out": {
       "active": true,
-      "last_cfs": 321.0,
+      "last_cfs": 335.0,
       "since": "2026-11-11T14:26:12+00:00"
     },
     "yankee-jim-running": {
       "active": false,
-      "last_cfs": 768.0,
+      "last_cfs": 945.0,
       "since": "2026-11-11T14:26:12+00:00"
     }
   }
