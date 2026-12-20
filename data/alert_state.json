@@ -2,17 +2,17 @@
   "rules": {
     "beartrap-too-high": {
       "active": false,
-      "last_cfs": 1150.0,
+      "last_cfs": 1180.0,
       "since": "2026-11-11T14:26:12+00:00"
     },
     "gallatin-canyon-big": {
       "active": false,
-      "last_cfs": 274.0,
+      "last_cfs": 301.0,
       "since": "2026-11-11T14:26:12+00:00"
     },
     "gallatin-canyon-in": {
       "active": false,
-      "last_cfs": 274.0,
+      "last_cfs": 301.0,
       "since": "2026-11-11T14:26:12+00:00"
     },
     "stillwater-dropping-out": {
