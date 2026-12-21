@@ -2,7 +2,7 @@
   "rules": {
     "beartrap-too-high": {
       "active": false,
-      "last_cfs": 1370.0,
+      "last_cfs": 1400.0,
       "since": "2026-11-11T14:26:12+00:00"
     },
     "gallatin-canyon-big": {
