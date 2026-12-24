@@ -2,7 +2,7 @@
   "rules": {
     "beartrap-too-high": {
       "active": false,
-      "last_cfs": 1160.0,
+      "last_cfs": 1140.0,
       "since": "2026-11-11T14:26:12+00:00"
     },
     "gallatin-canyon-big": {
@@ -22,7 +22,7 @@
     },
     "yankee-jim-running": {
       "active": false,
-      "last_cfs": 644.0,
+      "last_cfs": 913.0,
       "since": "2026-11-11T14:26:12+00:00"
     }
   }
