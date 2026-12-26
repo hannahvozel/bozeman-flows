@@ -7,12 +7,12 @@
     },
     "gallatin-canyon-big": {
       "active": false,
-      "last_cfs": 274.0,
+      "last_cfs": 270.0,
       "since": "2026-11-11T14:26:12+00:00"
     },
     "gallatin-canyon-in": {
       "active": false,
-      "last_cfs": 274.0,
+      "last_cfs": 270.0,
       "since": "2026-11-11T14:26:12+00:00"
     },
     "stillwater-dropping-out": {
@@ -22,7 +22,7 @@
     },
     "yankee-jim-running": {
       "active": false,
-      "last_cfs": 843.0,
+      "last_cfs": 828.0,
       "since": "2026-11-11T14:26:12+00:00"
     }
   }
